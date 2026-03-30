@@ -1,0 +1,8 @@
+{
+  "prompt": "A traditional Japanese ukiyo-e woodblock print depicting a stylized mountainous landscape with multiple curved descending paths flowing down toward a valley. Small human figures are shown walking along different paths, gradually converging toward the lowest point in the valley. The composition uses strong diagonal flow, flat areas of muted color, bold contour lines, minimal shading, and visible woodblock texture. The sky features simple gradients with no realism. The scene is calm and structured, emphasizing gradual movement downward. No text, no modern elements, no photorealism. Authentic Edo period ukiyo-e style, inspired by Hokusai and Hiroshige, wide composition",
+  "model": "Ideogram 2",
+  "concept": "Gradient Descent",
+  "tradition_name": "Japanese Ukiyo-e Woodblock Print",
+  "tradition_period": "Edo period (1603–1868)",
+  "tradition_approach": "Used flat color fields, bold contour lines, diagonal composition, and stylized landscapes to represent gradual descent paths converging to a valley, mirroring optimization flow"
+}
